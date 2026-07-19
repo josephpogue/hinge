@@ -1,0 +1,6 @@
+# working screenshots and per-run logs stay local (personal data)
+shots/
+sessions/
+.env
+__pycache__/
+.venv/
